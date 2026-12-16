@@ -10,3 +10,10 @@
   menus, scrolling always doubled by buttons. See the specification (cahier des charges).
 - One step per branch and pull request. The owner compiles and tests on Windows: always say what
   was not compiled or not tested, and never promise untested behaviour.
+- **Releasing a version**: `<Version>` in `Ludopol.csproj`, workflow *Release* on
+  GitHub with the number, review the draft, then "Publish release".
+  **Then, once the setup is published, update the kopol.xyz website** (owner's clone
+  `D:\TRAVAIL\KOPOL.XYZ`, follow its `CLAUDE.md`): pages `ludopol/index.html` and
+  `en/ludopol/index.html`, download links `…/releases/download/vX.Y.Z/Ludopol-X.Y.Z-setup.exe`,
+  the file name, the "Version …" line, and texts or screenshots if features changed. Check that the setup link works before merging the website pull request: merging puts
+  it online at OVH.

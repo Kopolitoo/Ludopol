@@ -174,7 +174,8 @@ Avec l'installateur `Ludopol-0.1.0-setup.exe` (page « Releases » du dépôt, o
 Publier une version : onglet « Actions » → « Release » → « Run workflow », taper le numéro
 (par exemple `0.1.0`). GitHub prépare un brouillon dans « Releases » avec l'installateur ; le
 relire puis « Publish release ». Le numéro de version de Ludopol est le `<Version>` de
-`Ludopol.csproj`.
+`Ludopol.csproj`. Ensuite, mettre à jour la page Ludopol de [kopol.xyz](https://kopol.xyz)
+(lien de téléchargement et numéro de version).
 
 ## Compiler et lancer
 
